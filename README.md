@@ -1,3 +1,7 @@
-# The Math Challenge v2.7.1
+# The Math Challenge v2.7.2
 
-Kompakt layoutopdatering. På almindelige desktopskærme er start- og spilskærmen komprimeret, så de centrale funktioner kan være synlige uden lodret scrolling. Top 10 er flyttet til et sammenklappeligt panel. Mobilvisningen bevarer den responsive opbygning.
+Mobilopdatering:
+- Tastaturbadges 1-6 og Q/W/E/R skjules automatisk ved skærmbredder på 768 px eller mindre.
+- Selve knapperne og touch-funktionerne fungerer uændret.
+- På desktop vises tastaturgenvejene fortsat.
+- Indeholder det kompakte layout fra v2.7.1 og funktionerne fra v2.7.

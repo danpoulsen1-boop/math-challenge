@@ -58,3 +58,10 @@
 @media (min-width:900px) and (max-height:760px){
   .app-shell{padding-top:8px}.topbar{margin-bottom:7px}.start-panel{max-height:calc(100vh - 82px);padding:18px 28px}.hero-copy h2{font-size:3.6rem}.setup-card{padding:12px 14px;gap:5px}.setup-card select,.setup-card input{padding:7px 9px;min-height:36px}.compact-leader{bottom:16px;left:28px}.kicker{font-size:.68rem}
 }
+
+/* v2.7.2: skjul tastaturgenveje paa mobil/tablet */
+@media (max-width:768px){
+  .key-hint{display:none!important}
+  .number-tile,.op-btn{padding-right:initial}
+  .op-symbol{font-size:2rem}
+}
