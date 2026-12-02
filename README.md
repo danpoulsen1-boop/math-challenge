@@ -1,16 +1,9 @@
-# The Math Challenge v2.6
+# The Math Challenge v2.6.1
 
-Tastaturgenveje er nu synlige direkte på knapperne.
+Rettelse af tastaturgenveje og visning.
 
-## Genveje
-- Talbrik 1-6: tasterne 1-6
-- Plus: Q eller +
-- Minus: W eller -
-- Gange: E, X eller *
-- Division: R eller /
-- Fortryd: Backspace
-- Ryd: Escape eller Delete
-- Aflever: Enter
-- Næste runde på resultatskærmen: N
-
-Mus og touch fungerer stadig som før.
+- 1-6 og numpad 1-6 vælger talbrikker.
+- Q/W/E/R vælger +, −, × og ÷.
+- +, -, *, X og / virker også.
+- Genvejstaster vises som små badges øverst til højre på knapperne.
+- Cache-busting (`?v=2.6.1`) sikrer, at GitHub Pages/browseren henter den nye CSS og JavaScript i stedet for at blande gamle og nye filer.
