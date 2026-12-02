@@ -1,10 +1,16 @@
-# The Math Challenge v2.5
+# The Math Challenge v2.6
 
-Ny indstilling: Løsningssværhedsgrad.
+Tastaturgenveje er nu synlige direkte på knapperne.
 
-- Let: 1-2 regnetrin
-- Mellem: 2-3 regnetrin
-- Svær: 3-4 regnetrin
-- Ekspert: 4-5 regnetrin
+## Genveje
+- Talbrik 1-6: tasterne 1-6
+- Plus: Q eller +
+- Minus: W eller -
+- Gange: E, X eller *
+- Division: R eller /
+- Fortryd: Backspace
+- Ryd: Escape eller Delete
+- Aflever: Enter
+- Næste runde på resultatskærmen: N
 
-Målet genereres ud fra de seks tal, målområdet og den valgte løsningssværhedsgrad. Derfor findes der på forhånd en gyldig løsning uden parenteser. Den bedste løsning vises trin for trin.
+Mus og touch fungerer stadig som før.
