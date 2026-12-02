@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="The Math Challenge - et hurtigt talspil til browseren.">
+  <title>The Math Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">NUMBERS GAME</p>
+        <h1>THE MATH CHALLENGE</h1>
+      </div>
+      <div class="scoreboard" aria-label="Pointtavle">
+        <span>RUNDE <strong id="roundNo">1</strong>/10</span>
+        <span>POINT <strong id="score">0</strong></span>
+        <span>BEDSTE <strong id="highScore">0</strong></span>
+      </div>
+    </header>
+
+    <section id="startScreen" class="panel start-panel">
+      <div class="hero-copy">
+        <p class="kicker">Seks tal. Ét mål. 30 sekunder.</p>
+        <h2>Hvor tæt kan du komme?</h2>
+        <p>Vælg antal store tal, start uret, og byg dit regnestykke. Hvert tal må højst bruges én gang.</p>
+      </div>
+      <div class="setup-card">
+        <label for="largeCount">Antal store tal</label>
+        <select id="largeCount">
+          <option value="0">0 store</option>
+          <option value="1">1 stort</option>
+          <option value="2" selected>2 store</option>
+          <option value="3">3 store</option>
+          <option value="4">4 store</option>
+        </select>
+        <button id="startGameBtn" class="primary-btn">START SPIL</button>
+        <button id="howBtn" class="text-btn">Sådan spiller du</button>
+      </div>
+    </section>
+
+    <section id="gameScreen" class="game-screen hidden" aria-live="polite">
+      <div class="stage">
+        <div class="timer-wrap" aria-label="Tid tilbage">
+          <div id="timer" class="timer">30</div>
+          <div class="timer-track"><div id="timerBar" class="timer-bar"></div></div>
+        </div>
+
+        <div class="target-wrap">
+          <span>MÅL</span>
+          <strong id="target">000</strong>
+        </div>
+
+        <div id="numbers" class="number-rack" aria-label="Tilgængelige tal"></div>
+
+        <div class="workspace">
+          <div class="display-card">
+            <span>DIT REGNESTYKKE</span>
+            <div id="expression" class="expression">Vælg et tal</div>
+            <div id="currentValue" class="current-value">Resultat: –</div>
+          </div>
+
+          <div class="operator-grid" aria-label="Regnearter">
+            <button class="op-btn" data-op="+" aria-label="Plus">+</button>
+            <button class="op-btn" data-op="-" aria-label="Minus">−</button>
+            <button class="op-btn" data-op="*" aria-label="Gange">×</button>
+            <button class="op-btn" data-op="/" aria-label="Division">÷</button>
+          </div>
+
+          <div class="action-row">
+            <button id="undoBtn" class="secondary-btn">FORTRYD</button>
+            <button id="resetBtn" class="secondary-btn">RYD</button>
+            <button id="submitBtn" class="primary-btn">AFLEVER</button>
+          </div>
+          <p id="message" class="message" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="resultScreen" class="panel result-panel hidden">
+      <p class="eyebrow">RESULTAT</p>
+      <h2 id="resultTitle">Godt forsøgt!</h2>
+      <div class="result-stats">
+        <div><span>Dit resultat</span><strong id="playerResult">–</strong></div>
+        <div><span>Afstand</span><strong id="distance">–</strong></div>
+        <div><span>Rundepoint</span><strong id="roundPoints">0</strong></div>
+      </div>
+      <div class="solution-card">
+        <span>BEDSTE LØSNING</span>
+        <p id="solutionText">Finder løsning…</p>
+      </div>
+      <button id="nextRoundBtn" class="primary-btn">NÆSTE RUNDE</button>
+      <button id="newGameBtn" class="text-btn">Start nyt spil</button>
+    </section>
+  </main>
+
+  <dialog id="howDialog">
+    <div class="dialog-inner">
+      <button id="closeHowBtn" class="dialog-close" aria-label="Luk">×</button>
+      <h2>Sådan spiller du</h2>
+      <ol>
+        <li>Du får seks tal og et mål mellem 100 og 999.</li>
+        <li>Tryk på et tal, en regneart og derefter et nyt tal.</li>
+        <li>Du må bruge hvert tal én gang. Kun hele, positive mellemresultater accepteres.</li>
+        <li>Præcist mål giver 10 point, inden for 5 giver 7, og inden for 10 giver 5.</li>
+      </ol>
+    </div>
+  </dialog>
+
+  <script src="solver.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
