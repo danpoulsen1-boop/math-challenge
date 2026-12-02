@@ -1,9 +1,6 @@
-# The Math Challenge v2.2
+# The Math Challenge v2.3
 
-Fejlrettelse af brugerdefineret målområde.
-
-- Brugerdefineret 100-101 genererer kun 100 eller 101.
-- Laveste mål, Højeste mål og Tid står nu tydeligt på hver sin linje.
-- Let/Mellem/Svær opdaterer felterne automatisk og låser dem.
-- Brugerdefineret låser felterne op.
-- Ekstra kontrol sikrer, at et genereret mål aldrig ligger uden for intervallet.
+- Automatisk aflevering, når det aktuelle resultat rammer målet præcist.
+- Spilleren behøver ikke længere trykke Aflever ved korrekt resultat.
+- Aflever-knappen beholdes til resultater, der er tæt på målet.
+- Indeholder rettelserne fra v2.2 til brugerdefineret målområde.
