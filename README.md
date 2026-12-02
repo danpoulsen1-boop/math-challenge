@@ -1,9 +1,8 @@
-# The Math Challenge v2.6.1
+# The Math Challenge v2.6.2
 
-Rettelse af tastaturgenveje og visning.
+Rettelse af visningen af Bedste løsning.
 
-- 1-6 og numpad 1-6 vælger talbrikker.
-- Q/W/E/R vælger +, −, × og ÷.
-- +, -, *, X og / virker også.
-- Genvejstaster vises som små badges øverst til højre på knapperne.
-- Cache-busting (`?v=2.6.1`) sikrer, at GitHub Pages/browseren henter den nye CSS og JavaScript i stedet for at blande gamle og nye filer.
+- Hvert regnetrin står nu på sin egen linje.
+- Den overflødige tekst "Start med 5" er fjernet.
+- Mellemresultater, fx 9 i næste linje, er resultatet fra forrige trin og ikke genbrug af en oprindelig talbrik.
+- Indeholder tastaturrettelserne fra v2.6.1.

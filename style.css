@@ -13,3 +13,6 @@
 .op-symbol{font-size:2rem;font-weight:900;line-height:1}
 .number-tile:disabled .key-hint{opacity:.45}
 .op-btn.selected .key-hint{background:#362b07;color:#fff1a4;border-color:#876d11}
+
+/* v2.6.2: bedste løsning på separate linjer */
+.solution-card p{white-space:pre-line;line-height:1.75;margin:10px 0 0}.solution-line{display:block}
