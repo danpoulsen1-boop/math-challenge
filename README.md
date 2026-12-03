@@ -1,7 +1,12 @@
-# The Math Challenge v2.7.2
+# Math Games v3.0
 
-Mobilopdatering:
-- Tastaturbadges 1-6 og Q/W/E/R skjules automatisk ved skærmbredder på 768 px eller mindre.
-- Selve knapperne og touch-funktionerne fungerer uændret.
-- På desktop vises tastaturgenvejene fortsat.
-- Indeholder det kompakte layout fra v2.7.1 og funktionerne fra v2.7.
+Ny spilportal med The Math Challenge som det første spil.
+
+## Upload til GitHub
+Upload alt indhold i denne ZIP til roden af dit eksisterende repository. Bevar mappestrukturen.
+
+## Struktur
+- `index.html` og `style.css`: ny forside
+- `games/math-challenge/`: The Math Challenge v2.7.2
+
+Din eksisterende GitHub Pages-adresse forbliver den samme. Klik på **SPIL NU** på forsiden for at åbne spillet.
