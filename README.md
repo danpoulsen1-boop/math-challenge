@@ -1,12 +1,5 @@
-# Math Games v3.0
+# Math Games v3.0.1
 
-Ny spilportal med The Math Challenge som det første spil.
+Vigtigt: Forsiden bruger `index.html` + `portal.css`. Det eksisterende Math Challenge ligger i `games/math-challenge/` med sin egen `style.css`.
 
-## Upload til GitHub
-Upload alt indhold i denne ZIP til roden af dit eksisterende repository. Bevar mappestrukturen.
-
-## Struktur
-- `index.html` og `style.css`: ny forside
-- `games/math-challenge/`: The Math Challenge v2.7.2
-
-Din eksisterende GitHub Pages-adresse forbliver den samme. Klik på **SPIL NU** på forsiden for at åbne spillet.
+Upload hele indholdet med mappestrukturen bevaret til roden af GitHub-repositoriet.
